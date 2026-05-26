@@ -1,5 +1,5 @@
 {% set name = "wikipedia-api" %}
-{% set version = "0.14.1" %}
+{% set version = "0.15.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 1a4ac428711f673a983be5676eb6c5fa39130fc5869893923435884e0e2c3c31
+  sha256: acc6965ed4b6948c61de5f6d1edcc49654e2fc7f7239f26111ccb4ea5796cc1d
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
   run:
     - httpx ==0.28.1
     - tenacity ==9.1.4
-    - click ==8.3.2
+    - click ==8.4.1
     - python >={{ python_min }}
     - requests ==2.32.5
 
