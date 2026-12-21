@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.15.0"
+  version: "0.17.0"
 
 package:
   name: wikipedia-api
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/w/wikipedia-api/wikipedia_api-${{ version }}.tar.gz
-  sha256: acc6965ed4b6948c61de5f6d1edcc49654e2fc7f7239f26111ccb4ea5796cc1d
+  sha256: 1a52c4f009ee473d833af5e46888f8a841836f0b61703919cdb58cec5344d4e7
 
 build:
   number: 0
@@ -22,11 +22,10 @@ requirements:
     - python ${{ python_min }}.*
     - hatchling
   run:
-    - httpx ==0.28.1
-    - tenacity ==9.1.4
-    - click ==8.4.1
     - python >=${{ python_min }}
-    - requests ==2.32.5
+    - click ==8.5.1
+    - httpx ==0.29.0
+    - tenacity ==9.2.1
 
 tests:
   - python:
